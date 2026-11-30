@@ -1246,6 +1246,19 @@ const places = [
         url: "https://perla.me/hotel-kredo",
       },
     ],
+    transportAdvice:
+      "For local bus journeys around Herceg Novi, check Blue Line’s published timetables. Confirm the timetable’s date, your nearest stop, direction, and return service before travelling. If arriving by intercity bus, check your onward route from the bus station to your accommodation. The Old Town has many steps, so ask about the nearest suitable drop-off point when bringing luggage. For taxis or airport transfers, agree on the full fare before departure. If driving, confirm parking arrangements with your accommodation before arrival.",
+
+    transportLinks: [
+      {
+        label: "Local bus timetables — Blue Line Herceg Novi",
+        url: "https://www.blueline-mne.com/index.php/gradski-prevoz/gradski-prevoz-herceg-novi",
+      },
+      {
+        label: "Getting here — Herceg Novi Tourism Organisation",
+        url: "https://hercegnovi.travel/en/useful-informations",
+      },
+    ],
   },
 
   {
