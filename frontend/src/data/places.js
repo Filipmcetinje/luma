@@ -1226,6 +1226,26 @@ const places = [
     ],
     description:
       "Herceg Novi sits where the Bay of Kotor opens to the Adriatic. Stone steps wind through the Old Town, and the walls of Forte Mare rise above the boats in Škver harbor. Down by the water, the Pet Danica promenade is a place to slow down, stop for a coffee, and watch the boats cross the bay.",
+    accommodationOptions: [
+      {
+        name: "Hotel Perla",
+        description:
+          "A seaside hotel in Savina, beside the Pet Danica promenade, with beach access and views towards the entrance to the bay.",
+        url: "https://perla.me/hotel-perla4",
+      },
+      {
+        name: "Lazure Hotel & Marina",
+        description:
+          "A waterfront hotel in Meljine, combining a restored historic building with contemporary accommodation, a marina, and a spa.",
+        url: "https://www.lazure.me/",
+      },
+      {
+        name: "Boutique Hotel Kredo",
+        description:
+          "A small hotel beside the marina in Meljine, with rooms, suites, and apartments near the seafront promenade.",
+        url: "https://perla.me/hotel-kredo",
+      },
+    ],
   },
 
   {
