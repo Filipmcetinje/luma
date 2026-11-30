@@ -1270,6 +1270,27 @@ const places = [
         websiteUrl:
           "https://igalospa.com/en/additional-offer/titos-villa-galeb/",
         websiteLabel: "Visiting Villa Galeb — Igalo Institute",
+
+        accommodationOptions: [
+          {
+            name: "Institut Dr Simo Milošević",
+            description:
+              "Igalo’s established rehabilitation institute, offering accommodation alongside physical medicine and rehabilitation programmes. Contact the institute to confirm available accommodation, treatment packages, and booking requirements.",
+            url: "https://igalospa.com/",
+          },
+          {
+            name: "Palmon Bay Hotel & Spa",
+            description:
+              "A waterfront hotel in Igalo, with a spa and access to the seafront for walks beside the bay.",
+            url: "https://palmonbayspa.com/",
+          },
+          {
+            name: "Hotel Lighthouse",
+            description:
+              "A hotel in central Igalo, near the sea and within reach of the area's cafés, restaurants, and promenade.",
+            url: "https://www.hotellighthouse.me/index.php/en/home-2",
+          },
+        ],
       },
     ],
   },
