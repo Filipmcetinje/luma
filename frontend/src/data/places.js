@@ -1259,6 +1259,19 @@ const places = [
         url: "https://hercegnovi.travel/en/useful-informations",
       },
     ],
+    nearbyPlaces: [
+      {
+        slug: "igalo",
+        title: "Igalo",
+        image:
+          "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/igalo.png",
+        description:
+          "Follow the Pet Danica promenade west from Herceg Novi to Igalo, where waterfront cafés and beaches offer places to pause beside the bay. Known for the Dr Simo Milošević Institute and its long tradition of rehabilitation tourism, Igalo also holds a chapter of Yugoslav history at Villa Galeb, a former residence of Josip Broz Tito. Combine a walk along the shore with a guided visit to the villa, checking tour availability before you go.",
+        websiteUrl:
+          "https://igalospa.com/en/additional-offer/titos-villa-galeb/",
+        websiteLabel: "Visiting Villa Galeb — Igalo Institute",
+      },
+    ],
   },
 
   {
