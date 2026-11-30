@@ -73,4 +73,7 @@
     <url>
     <loc>https://luma-montenegro.vercel.app/places/10</loc>
   </url>
+    <url>
+    <loc>https://luma-montenegro.vercel.app/places/8/nearby/igalo</loc>
+  </url>
 </urlset>
