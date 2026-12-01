@@ -1292,6 +1292,14 @@ const places = [
           },
         ],
       },
+      {
+        slug: "rose",
+        title: "Rose",
+        image:
+          "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/rose.png",
+        description:
+          "Across the water from Herceg Novi, Rose curves around a small harbour on the Luštica peninsula. Stone houses line the waterfront, with boats moored close to shore and wooded slopes rising behind the village. Walk along the harbour, pause for a meal beside the sea, or spend time swimming and looking across the bay towards Herceg Novi. If arriving by boat, confirm the departure point and return crossing before setting out.",
+      },
     ],
   },
 
