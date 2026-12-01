@@ -1320,6 +1320,14 @@ const places = [
           },
         ],
       },
+      {
+        slug: "zanjice",
+        title: "Žanjice",
+        image:
+          "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/zanjice.png",
+        description:
+          "On the outer coast of Luštica, Žanjice opens onto a bay of clear water, with a pebble beach and old olive groves behind the shore. Spend time swimming, walk beside the water, or pause for lunch overlooking the cove. It is also a departure point for boat excursions towards the Blue Cave. Before booking a crossing or excursion, confirm the stops, weather arrangements, and return time. If arriving by road, check parking and the final walking route to the beach.",
+      },
     ],
   },
 
