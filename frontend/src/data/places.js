@@ -1299,6 +1299,26 @@ const places = [
           "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/rose.png",
         description:
           "Across the water from Herceg Novi, Rose curves around a small harbour on the Luštica peninsula. Stone houses line the waterfront, with boats moored close to shore and wooded slopes rising behind the village. Walk along the harbour, pause for a meal beside the sea, or spend time swimming and looking across the bay towards Herceg Novi. If arriving by boat, confirm the departure point and return crossing before setting out.",
+        accommodationOptions: [
+          {
+            name: "Forte Rose",
+            description:
+              "Seaside accommodation in Rose, with stone villas and suites, terraces, and access to the waterfront.",
+            url: "https://forterose.me/accomodation/",
+          },
+          {
+            name: "Apartments Barižon",
+            description:
+              "Apartments in Rose with kitchens, outdoor space, and access to the sea, near the small bay of Male Rose.",
+            url: "https://www.booking.com/hotel/me/apartments-barizon.html",
+          },
+          {
+            name: "Little Rose Bay",
+            description:
+              "Self-catering apartments beside Male Rose bay, with sea views, kitchens, and terraces. Ask about the walking route from parking and help with luggage.",
+            url: "https://www.montenegro-traveler.com/en/Apartments/Rose/Little-Rose-Bay",
+          },
+        ],
       },
     ],
   },
