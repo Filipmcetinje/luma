@@ -1355,6 +1355,32 @@ const places = [
           "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/kumbor.png",
         description:
           "East of Herceg Novi, Kumbor, Đenovići, and Baošići follow the shoreline, with small beaches, waterfront houses, and places to stop beside the bay. In Kumbor, Portonovi adds a marina, landscaped squares, and restaurants overlooking the boats. Continue along the coast through Đenovići towards Baošići for swimming, seaside cafés, and views across the water to Luštica. Explore at your own pace, combining time on the shore with a walk through these neighbouring settlements.",
+        accommodationOptions: [
+          {
+            name: "One&Only Portonovi",
+            description:
+              "A luxury beachfront resort in Portonovi, Kumbor, with rooms, suites, and villas near the marina.",
+            url: "https://www.oneandonlyresorts.com/portonovi",
+          },
+          {
+            name: "Carine Hotel Kumbor",
+            description:
+              "A beachfront hotel in Kumbor, with indoor and outdoor pools, spa facilities, and views across the Bay of Kotor.",
+            url: "https://carinehotels.me/en/carine-hotel-kumbor-superior-4/",
+          },
+          {
+            name: "Hotel Fiammanti",
+            description:
+              "A hotel in Đenovići, offering a base for exploring the village and the surrounding Herceg Novi riviera.",
+            url: "https://www.hotelfiammanti.me/index.php/en/",
+          },
+          {
+            name: "Monte Aria Panorama Suites",
+            description:
+              "Apartment accommodation in Baošići, offering an alternative to a hotel stay along this part of the bay.",
+            url: "https://montearia.com/en/contact/",
+          },
+        ],
       },
     ],
   },
