@@ -1326,7 +1326,35 @@ const places = [
         image:
           "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/zanjice.png",
         description:
-          "On the outer coast of Luštica, Žanjice opens onto a bay of clear water, with a pebble beach and old olive groves behind the shore. Spend time swimming, walk beside the water, or pause for lunch overlooking the cove. It is also a departure point for boat excursions towards the Blue Cave. Before booking a crossing or excursion, confirm the stops, weather arrangements, and return time. If arriving by road, check parking and the final walking route to the beach.",
+          "Near the entrance to the Bay of Kotor, Žanjice offers clear water, a pebble beach, and olive groves behind the shore. It is a place to slow down, swim, and enjoy peaceful evenings, though summer boat excursions bring more visitors during the day. From here, explore nearby Mirište and the coastal fortress of Arza, or take a boat towards the Blue Cave and the island fortress of Mamula. Herceg Novi lies across the water, with boats offering a direct connection. Confirm seasonal departures and return times before setting out.",
+        accommodationOptions: [
+          {
+            name: "Hotel Art Media",
+            description:
+              "A small seaside hotel in Žanjice, surrounded by pine and olive trees, with accommodation close to the water.",
+            url: "https://hotelartmedia.com/en/home/",
+          },
+          {
+            name: "Apartments Bojović",
+            description:
+              "Studios and apartments in the Žanjice–Mirište area, with kitchens and outdoor terraces.",
+            url: "https://www.apartments-zanjice.com/apartments/",
+          },
+          {
+            name: "Villa Nautica",
+            description:
+              "Apartments near Mirište and Žanjice beaches, with kitchens, separate entrances, and terraces.",
+            url: "https://www.booking.com/hotel/me/apartmani-miriste-zanjice.html",
+          },
+        ],
+      },
+      {
+        slug: "kumbor-djenovici-baosici",
+        title: "Kumbor, Đenovići & Baošići",
+        image:
+          "https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1600/kumbor.png",
+        description:
+          "East of Herceg Novi, Kumbor, Đenovići, and Baošići follow the shoreline, with small beaches, waterfront houses, and places to stop beside the bay. In Kumbor, Portonovi adds a marina, landscaped squares, and restaurants overlooking the boats. Continue along the coast through Đenovići towards Baošići for swimming, seaside cafés, and views across the water to Luštica. Explore at your own pace, combining time on the shore with a walk through these neighbouring settlements.",
       },
     ],
   },
