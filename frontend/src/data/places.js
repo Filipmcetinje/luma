@@ -1436,6 +1436,8 @@ const places = [
         url: "https://hotelzlatnibor.me/en/home/",
       },
     ],
+    transportAdvice:
+      "If arriving by bus, check services to Žabljak for your travel date and arrange the onward journey to your accommodation. Staying in Žabljak can make some outings easier without a car, but the Tara Bridge, canyon viewpoints, and more distant trailheads require separate transport planning. Ask your accommodation about local taxis, transfers, or organised excursions, and agree on the full fare and return pickup before departure. If driving, check road and weather conditions before setting out, especially in winter, and confirm access and parking with your accommodation.",
   },
 
   {
