@@ -253,6 +253,24 @@ const places = [
               "A waterfront resort in Donji Stoliv, home to VRMAC Health & Wellbeing Retreat de’MAR.",
             url: "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort",
           },
+          {
+            name: "Apartments Maja",
+            description:
+              "Apartments near the waterfront in Stoliv, offering a base for swimming and exploring the Bay of Kotor.",
+            url: "https://www.stoliv.net/en/",
+          },
+          {
+            name: "Apartments Đurović",
+            description:
+              "Self-catering apartments in Stoliv, with a garden and access to a private beach area.",
+            url: "https://www.booking.com/hotel/me/apartmani-stoliv.en-gb.html",
+          },
+          {
+            name: "Apartment Stoliv Mare",
+            description:
+              "An apartment in Donji Stoliv, offering a base for a stay beside the Bay of Kotor.",
+            url: "https://www.booking.com/hotel/me/apartment-stoliv-mare.html",
+          },
         ],
       },
     ],
