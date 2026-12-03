@@ -1416,6 +1416,26 @@ const places = [
     ],
     description:
       "Durmitor’s landscape stretches from limestone peaks and glacial lakes to the deep canyon carved by the Tara River. Flowing through the national park, the Tara runs far below steep, forested slopes, connecting the mountain landscape with Europe's deepest gorge. Near Žabljak, Black Lake offers another view of Durmitor, with mountain peaks rising above its wooded shores. Together, the mountains, lakes, and river canyon give this part of Montenegro its remarkable character.",
+    accommodationOptions: [
+      {
+        name: "Hotel SOA",
+        description:
+          "A hotel in Žabljak, offering rooms and suites as a base for exploring Durmitor and Black Lake.",
+        url: "https://www.hotelsoa.com/",
+      },
+      {
+        name: "Hotel Polar Star",
+        description:
+          "A mountain-style hotel in Borje, outside Žabljak, with rooms and apartments surrounded by meadows and mountain scenery.",
+        url: "https://www.polarstar.me/en/",
+      },
+      {
+        name: "Hotel Zlatni Bor",
+        description:
+          "A hotel with a restaurant on the Žabljak–Pljevlja road, around two kilometres from Žabljak’s centre.",
+        url: "https://hotelzlatnibor.me/en/home/",
+      },
+    ],
   },
 
   {
