@@ -170,19 +170,32 @@ function NearbyPlaceDetails() {
               availability.
             </p>
 
+            {nearbyPlace.accommodationOptions.some(
+              (option) => option.isAffiliate,
+            ) && (
+              <p className="nearby-place-details__affiliate-disclosure">
+                Luma earns a commission when you book through affiliate links
+                below.
+              </p>
+            )}
+
             <ul className="nearby-place-details__accommodations">
               {nearbyPlace.accommodationOptions.map((option) => (
                 <li key={option.url}>
                   <a
                     href={option.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel={
+                      option.isAffiliate
+                        ? "sponsored noopener noreferrer"
+                        : "noopener noreferrer"
+                    }
                   >
                     <strong>{option.name}</strong>
 
                     {option.description && <p>{option.description}</p>}
 
-                    <span>View property details →</span>
+                    <span>{option.linkLabel || "View property details"} →</span>
                   </a>
                 </li>
               ))}

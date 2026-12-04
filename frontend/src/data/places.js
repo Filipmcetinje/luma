@@ -216,7 +216,9 @@ const places = [
             name: "Hotel Libertas",
             description:
               "A hotel in an 18th-century stone house, with an outdoor pool, private beach, and sea-view rooms.",
-            url: "https://www.montenegro.travel/en/plan-your-stay-in-montenegro/where-to-stay/489-libertas",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Flibertas.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Djurovic Apartments",
@@ -251,7 +253,9 @@ const places = [
             name: "Hyatt Regency Kotor Bay Resort",
             description:
               "A waterfront resort in Donji Stoliv, home to VRMAC Health & Wellbeing Retreat de’MAR.",
-            url: "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fblue-kotor-bay-premium-amp-gourmet-resort.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartments Maja",
@@ -263,7 +267,9 @@ const places = [
             name: "Apartments Đurović",
             description:
               "Self-catering apartments in Stoliv, with a garden and access to a private beach area.",
-            url: "https://www.booking.com/hotel/me/apartmani-stoliv.en-gb.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartmani-stoliv.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartment Stoliv Mare",
