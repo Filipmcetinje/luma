@@ -229,8 +229,10 @@ const places = [
           {
             name: "Villa Old Mariner",
             description:
-              "A traditional stone villa in Prčanj. Explore its rooms and contact the property to check availability and prices for your dates.",
-            url: "https://villaoldmariner.com/home",
+              "A traditional stone villa in Prčanj. Check availability and prices for your dates on Booking.com.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-old-mariner-kotor.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Art Galathea",
