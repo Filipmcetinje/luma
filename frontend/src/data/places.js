@@ -76,7 +76,9 @@ const places = [
         name: "Hotel Monte Cristo",
         description:
           "A boutique hotel in a restored historic building on the Maritime Museum square, inside Kotor’s Old Town.",
-        url: "https://www.hotelmontecristo.me/",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fgarni-montecristo.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Vardar",
@@ -90,7 +92,9 @@ const places = [
         name: "Apartments Wine House Old Town",
         description:
           "Apartments in an old stone building inside the town walls, with kitchenettes for preparing your own meals.",
-        url: "https://wine-house.me/Home.html",
+        url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fstari-grad.en-gb.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
 
