@@ -118,22 +118,28 @@ const places = [
         ],
         accommodationOptions: [
           {
-            name: "Casa del Mare – Pietra",
-            description:
-              "Hotel near the waterfront, about 3 km from Kotor’s Old Town according to Montenegro’s official tourism listing.",
-            url: "https://www.montenegro.travel/en/plan-your-stay-in-montenegro/where-to-stay/461-casa-del-mare-pietra",
-          },
-          {
             name: "Forza Mare",
             description:
-              "A five-star boutique hotel on the waterfront, listed by Montenegro’s official tourism website.",
-            url: "https://www.montenegro.travel/en/plan-your-stay-in-montenegro/where-to-stay/349-forza-mare",
+              "A five-star boutique hotel on the waterfront in Dobrota, with a private beach area beside the Bay of Kotor.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fforza-mare-kotor.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
-            name: "Point of View — One-Bedroom Apartment",
+            name: "HUMA Kotor Bay Hotel and Villas",
             description:
-              "A one-bedroom apartment with a kitchen. The host states that parking must be reserved.",
-            url: "https://www.airbnb.com/rooms/653404430312412716",
+              "A waterfront hotel in Dobrota, offering rooms and villas with a private beach area beside the Bay of Kotor.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fallure-palazzi-kotor-bay.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Palazzo Radomiri Heritage Boutique Hotel",
+            description:
+              "A waterfront heritage hotel in Dobrota, with an outdoor swimming pool and a private beach area overlooking the Bay of Kotor.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpalazzo-radomiri.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
