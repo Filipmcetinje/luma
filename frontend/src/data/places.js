@@ -224,7 +224,9 @@ const places = [
             name: "Djurovic Apartments",
             description:
               "Apartments with equipped kitchens and dining areas—a self-catering option to compare with hotel stays.",
-            url: "https://djurovicapartmani.com/",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-durovic-prcanj.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Villa Old Mariner",
@@ -238,7 +240,9 @@ const places = [
             name: "Art Galathea",
             description:
               "A hotel in an 18th-century stone building near the beach, combining traditional décor with modern amenities.",
-            url: "https://www.montenegro.travel/en/plan-your-stay-in-montenegro/where-to-stay/531-art-galathea",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fgalathea.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
