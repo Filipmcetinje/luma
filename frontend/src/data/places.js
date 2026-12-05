@@ -189,19 +189,25 @@ const places = [
             name: "Casa del Mare – Amfora",
             description:
               "A seaside hotel with balcony suites overlooking the bay or mountains, a restaurant, and a beach directly in front.",
-            url: "https://casadelmare.me/cdm-amfora.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Famfora.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
-            name: "Villa Popović",
+            name: "J & P Apartments Orahovac",
             description:
-              "Studios and larger apartments with access to a shared garden overlooking the bay. Options include two-bedroom apartments.",
-            url: "https://villapopovic.com/",
+              "Self-catering apartments in Orahovac with kitchenettes, balconies, sea views, and on-site parking.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fj-amp-p-apartments-orahovac.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
-            name: "Kompas Apartments",
+            name: "Apartments Villa Eden",
             description:
-              "Self-catering apartments with equipped kitchens and sea-view balconies. The property lists one parking space per apartment.",
-            url: "https://www.kompasapartmani.com/index",
+              "Self-catering apartments in Orahovac with kitchenettes, a swimming pool, a garden, and terraces, within walking distance of the beach.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-villa-eden.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
