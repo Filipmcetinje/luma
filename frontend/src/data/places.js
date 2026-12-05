@@ -155,19 +155,25 @@ const places = [
             name: "Villa Nikčević",
             description:
               "Seafront rooms and apartments with a swimming pool, private beach, restaurant, and free parking.",
-            url: "https://vilanikcevic.com/en/about-us/",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvila-nikcevic-kotor.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
-            name: "Villa Ljuta",
+            name: "Apartments Caserma",
             description:
-              "A whole four-bedroom villa with three bathrooms, a swimming pool, and a large terrace—an option for families travelling together.",
-            url: "https://villaljuta.com/",
+              "Self-catering apartments on Ljuta’s waterfront, with equipped kitchens and access to a private pontoon beside the Bay of Kotor.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartment-caserma.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
-            name: "Porta del Mare I – Sea View",
+            name: "Apartment Radimiri",
             description:
-              "A seafront studio in Ljuta with a kitchen, air conditioning, and free parking, listed on Airbnb.",
-            url: "https://www.airbnb.com/rooms/35767536",
+              "A beachfront apartment in Ljuta with two bedrooms, two bathrooms, a garden, and a private beach area beside the Bay of Kotor.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartman-kotor2.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
