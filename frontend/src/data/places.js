@@ -286,10 +286,12 @@ const places = [
             isAffiliate: true,
           },
           {
-            name: "Apartments Maja",
+            name: "StOliva Residence with Infinity Pool",
             description:
-              "Apartments near the waterfront in Stoliv, offering a base for swimming and exploring the Bay of Kotor.",
-            url: "https://www.stoliv.net/en/",
+              "Accommodation in Stoliv with an infinity pool and views across the Bay of Kotor.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-st-oliva.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartments Đurović",
@@ -303,7 +305,9 @@ const places = [
             name: "Apartment Stoliv Mare",
             description:
               "An apartment in Donji Stoliv, offering a base for a stay beside the Bay of Kotor.",
-            url: "https://www.booking.com/hotel/me/apartment-stoliv-mare.html",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartment-stoliv-mare.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
@@ -329,19 +333,25 @@ const places = [
         name: "Hotel Conte",
         description:
           "Rooms and apartments in restored stone houses and palaces, with a waterfront restaurant in the heart of Perast.",
-        url: "https://hotelconte.me/",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Frestoran-conte.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Heritage Grand Perast",
         description:
           "A luxury hotel in a restored 18th-century palace beside the Bay of Kotor.",
-        url: "https://hotelheritagegrandperast.com/",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fiberostar-perast-perast123456789101112131415161718.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Leon Coronato",
         description:
           "A waterfront hotel in Perast, offering rooms beside the bay.",
-        url: "https://leoncoronato.com/rooms/",
+        url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fleon-coronato.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
