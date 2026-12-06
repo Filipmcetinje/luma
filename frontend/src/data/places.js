@@ -375,19 +375,33 @@ const places = [
             name: "Mövenpick Hotel & Residences Teuta Kotor Bay",
             description:
               "A beachfront hotel in Risan with rooms, suites, and residences overlooking the Bay of Kotor.",
-            url: "https://all.accor.com/hotel/B990/index.en.shtml",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmovenpick-teuta-kotor-bay.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Risan Bay",
             description:
               "One- and two-bedroom apartments steps from Pomodna Beach, with sea-view and garden-view options.",
-            url: "https://www.booking.com/hotel/me/risan-bay.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Frisan-bay.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Villa Risan Apartments",
             description:
-              "A family-run villa with studios and suites, a shared garden, and options with terraces or views of the bay.",
-            url: "https://villarisanapartments.com/",
+              "Studios and apartments with kitchenettes, a shared garden, and options with terraces or views of the bay.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-risan.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Apartments Ćuković",
+            description:
+              "Self-catering apartments in Risan with kitchenettes, balconies, sea views, and free private parking.",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-cukovic-risan.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
