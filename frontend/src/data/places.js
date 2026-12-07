@@ -472,13 +472,17 @@ const places = [
         name: "Hotel Monte Rosa",
         description:
           "A hotel at Ivanova Korita inside Lovćen National Park, with views of the surrounding mountains.",
-        url: "https://www.booking.com/hotel/me/monte-rosa.html",
+        url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmonte-rosa.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Ivanov Konak",
         description:
           "Rooms and studio apartments at Ivanova Korita, surrounded by beech forest, with a restaurant and nearby walking trails.",
-        url: "https://www.ivanovakorita.com/en/hotel-ivanov-konak/",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fivanov-konak.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
