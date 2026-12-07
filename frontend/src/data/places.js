@@ -650,19 +650,25 @@ const places = [
             name: "Hotel S Family Jovićević",
             description:
               "A hotel with a restaurant, garden, and private parking.",
-            url: "https://www.booking.com/hotel/me/pansion-5.html",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpansion-5.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartment Jovićević",
             description:
               "A three-bedroom apartment with a fully equipped kitchen and a terrace overlooking the river.",
-            url: "https://www.booking.com/hotel/me/apartments-jovicevic.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-jovicevic.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartment Vujović",
             description:
               "A one-bedroom apartment with a living room, terrace, garden, and private parking.",
-            url: "https://www.booking.com/hotel/me/rijeka-crnojevica-apartment-vujovic.html",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Frijeka-crnojevica-apartment-vujovic.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
