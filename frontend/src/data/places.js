@@ -684,13 +684,17 @@ const places = [
             name: "Ethno Village St George",
             description:
               "A village-style accommodation complex offering standard apartments and deluxe suites in Njeguši.",
-            url: "https://www.eng.etnoselosvetigeorgije.com/apartments/",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fsveti-dorde.lt.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Njeguši Oasis",
             description:
               "A one-bedroom apartment with a kitchen, terrace, mountain views, and private parking.",
-            url: "https://www.booking.com/hotel/me/njegusi-oasis-a-place-to-charge-your-batteries.en-gb.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fnjegusi-oasis-a-place-to-charge-your-batteries.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Kutak prirode",
