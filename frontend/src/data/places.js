@@ -583,19 +583,33 @@ const places = [
         name: "Hotel Gradska Cetinje",
         description:
           "A hotel in the historic centre, convenient for exploring Cetinje’s museums, palaces, and cafés.",
-        url: "https://www.gradska.me/",
+        url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fgradska-cetinje.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Dapčević",
         description:
           "A hotel in Cetinje for visitors looking for a town base while exploring the surrounding area.",
-        url: "https://www.booking.com/hotel/me/dapcevic.en-gb.html",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fdapcevic.en-gb.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
+        name: "Pansion 22",
+        description:
+          "A guesthouse in Cetinje, offering a base for exploring the town’s museums, palaces, and cafés.",
+        url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpansion-22-cetinje.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "La Vecchia Casa",
         description:
           "A guesthouse in a historic building in Cetinje, with a garden and terrace.",
-        url: "https://www.lavecchiacasa.com/",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fla-vecchia-casa.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
