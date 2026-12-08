@@ -769,16 +769,20 @@ const places = [
     },
     accommodationOptions: [
       {
-        name: "Hotel Pine",
-        description:
-          "A hotel on the Pine waterfront in central Tivat, convenient for exploring the town on foot.",
-        url: "https://www.htpmimoza.me/en/pine.html",
-      },
-      {
         name: "Regent Porto Montenegro",
         description:
           "A luxury hotel within Porto Montenegro’s marina village, beside waterfront restaurants and shops.",
-        url: "https://www.ihg.com/regent/hotels/gb/en/porto-montenegro/tivpm/hoteldetail",
+        url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fregent-porto-montenegro.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
+        name: "Hotel Pine",
+        description:
+          "A hotel on the Pine waterfront in central Tivat, convenient for exploring the town on foot.",
+        url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpine.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Carrubba",
