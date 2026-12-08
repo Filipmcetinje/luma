@@ -700,7 +700,9 @@ const places = [
             name: "Kutak prirode",
             description:
               "An apartment in Njeguši with a terrace, private parking, and Wi-Fi.",
-            url: "https://www.booking.com/hotel/me/kutak-prirode.html",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fkutak-prirode.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
