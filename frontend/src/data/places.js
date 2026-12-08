@@ -785,10 +785,20 @@ const places = [
         isAffiliate: true,
       },
       {
+        name: "Boutique Hotel La Roche",
+        description:
+          "A boutique hotel on Tivat’s waterfront promenade, with a private beach area and views across the bay.",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fla-roche.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
         name: "Hotel Carrubba",
         description:
           "A waterfront hotel in a restored 19th-century stone building in Donja Lastva, with views across the bay.",
-        url: "https://www.septemberhotels.com/carruba-tivat/",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fseptember.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
