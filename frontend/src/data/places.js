@@ -826,19 +826,25 @@ const places = [
             name: "Apartments Villa Serventi",
             description:
               "Apartments in a historic waterfront building in Lepetane, with kitchenettes, sea views, and private parking.",
-            url: "https://www.booking.com/hotel/me/villa-serventi.html",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-serventi.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartments Okuka",
             description:
               "Self-catering apartments in Lepetane with kitchenettes, balconies with sea views, and private parking.",
-            url: "https://www.booking.com/hotel/me/apartments-okuka-tivat.html",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-okuka-tivat.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartman Lepetane",
             description:
               "A studio apartment in Lepetane with a kitchenette, a balcony overlooking the sea, and private parking.",
-            url: "https://www.booking.com/hotel/me/apartman-lepetane.html",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartman-lepetane.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         transportAdvice:
