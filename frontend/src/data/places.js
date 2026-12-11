@@ -904,18 +904,32 @@ const places = [
             name: "Hotel Anderba",
             description:
               "A hotel in Krašići with rooms overlooking the bay, a restaurant, and a sun terrace.",
-            url: "https://www.booking.com/hotel/me/anderba.html",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fanderba.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Villa Mare Apartments",
             description: "Holiday apartments in Krašići with an outdoor pool.",
-            url: "https://www.booking.com/hotel/me/vila-mare.html",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvila-mare.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Leut Stone Residence",
+            description:
+              "A beachfront villa in Krašići overlooking the Bay of Tivat.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fleut1.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Rosemary Terrace Krasici",
             description:
               "A private apartment in Krašići with a sea-view balcony and on-site parking.",
-            url: "https://www.booking.com/hotel/me/rosemary-terrace-krasici.html",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Frosemary-terrace-krasici.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         transportAdvice:
