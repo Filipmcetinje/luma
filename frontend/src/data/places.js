@@ -876,13 +876,17 @@ const places = [
             name: "The Chedi Luštica Bay",
             description:
               "A luxury waterfront hotel in Marina Village, offering rooms and suites beside the Adriatic.",
-            url: "https://www.chedilusticabay.com/",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fthe-chedi-lustica-bay.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Luštica Bay Vacation Homes",
             description:
               "Holiday accommodation across Luštica Bay, including Marina Village and Centrale. Check the individual property’s location and included facilities before booking.",
-            url: "https://lusticabay.com/lustica-bay-vacation-homes/",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Flustica-bay-apartments.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         websiteUrl: "https://lusticabay.com/",
