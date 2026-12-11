@@ -955,19 +955,25 @@ const places = [
             name: "Hotel Carrubba",
             description:
               "A waterfront hotel in a restored 19th-century stone building in Donja Lastva, with views across the bay.",
-            url: "https://www.septemberhotels.com/carruba-tivat/",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fseptember.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Ollie’s Hotel by the Sea",
             description:
               "A boutique hotel on the Donja Lastva waterfront with a terrace and a restaurant.",
-            url: "https://www.ollieshoteltivat.com/en",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Follies-by-the-sea.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Zebra",
             description:
               "Accommodation in Donja Lastva with double rooms and one-bedroom suites.",
-            url: "https://www.booking.com/hotel/me/zebra-tivat.html",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fzebra-tivat.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
