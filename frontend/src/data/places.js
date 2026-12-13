@@ -1043,6 +1043,22 @@ const places = [
         isAffiliate: true,
       },
       {
+        name: "Merit Starlit Hotel & Residences",
+        description:
+          "A luxury hotel a short walk from Budva’s Old Town, with rooms and suites near the waterfront.",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmerit-starlit-amp-residences.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
+        name: "Boutique Hotel Vissi d’Arte",
+        description:
+          "An upscale boutique hotel near Budva’s marina, a short walk from the Old Town.",
+        url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvissi-d-39-arte.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
         name: "Hotel Slovenska Plaža",
         description:
           "A resort complex near Slovenska Plaža beach in Budva, with standard and premium rooms.",
