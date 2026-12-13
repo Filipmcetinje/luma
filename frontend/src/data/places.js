@@ -1038,7 +1038,9 @@ const places = [
         name: "Avala Resort & Villas",
         description:
           "A seaside resort beside Budva’s Old Town walls, overlooking Ricardova Glava Beach.",
-        url: "https://avalaresort.com/",
+        url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Favala-resort-villas.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Astoria Budva",
