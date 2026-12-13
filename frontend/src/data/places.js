@@ -1043,16 +1043,28 @@ const places = [
         isAffiliate: true,
       },
       {
+        name: "Hotel Slovenska Plaža",
+        description:
+          "A resort complex near Slovenska Plaža beach in Budva, with standard and premium rooms.",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fslovenska-plaza-budva1.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
+      {
         name: "Hotel Astoria Budva",
         description:
           "Rooms and suites inside the Old Town, with its historic streets, restaurants, and cultural sights close by.",
-        url: "https://astoriamontenegro.com/astoria-budva/",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fastoria.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Hotel Majestic",
         description:
           "A hotel near the Old Town and beaches, with rooms, suites, and the Hemingway Bar & Restaurant.",
-        url: "https://www.majestichotel.me/en/",
+        url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmajestic.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
