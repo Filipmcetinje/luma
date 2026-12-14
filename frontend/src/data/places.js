@@ -1109,6 +1109,13 @@ const places = [
             isAffiliate: true,
           },
           {
+            name: "Eurostars Queen of Montenegro",
+            description: "A hotel in Bečići near the beach.",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fthe-queen-of-montenegro.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
             name: "Iberostar Waves Bellevue",
             description:
               "A beachfront hotel surrounded by spacious gardens on Bečići Bay.",
@@ -1129,6 +1136,14 @@ const places = [
             description:
               "A four-star hotel near Bečići Beach with sea-view room options.",
             url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fkatamare.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Hotel Bono",
+            description:
+              "A hotel near Bečići Beach with rooms that offer balconies.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fbono.html",
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
