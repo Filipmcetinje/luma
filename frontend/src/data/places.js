@@ -1222,6 +1222,21 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Hotel Adrović",
+            description:
+              "A hillside hotel overlooking Sveti Stefan island and the Adriatic.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fadrovic-sveti-stefan.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Vivid Blue Serenity Resort",
+            description: "A resort in Reževići, near Sveti Stefan.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvivid-blue-budva.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
       },
       {
