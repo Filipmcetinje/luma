@@ -1104,19 +1104,33 @@ const places = [
             name: "Splendid Conference & Spa Resort",
             description:
               "A beachfront resort with direct beach access, a spa, and restaurants.",
-            url: "https://www.montenegrostars.com/en/splendid-home",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fsplendid-confetence-spa-resort.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Iberostar Waves Bellevue",
             description:
               "A beachfront hotel surrounded by spacious gardens on Bečići Bay.",
-            url: "https://www.iberostar.com/en/hotels/budva/iberostar-waves-bellevue/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fbellevue.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Montenegro Beach Resort",
             description:
               "A seaside resort with a dedicated beach area and all-inclusive stay options.",
-            url: "https://www.montenegrostars.com/en/faq-hotel-montenegro",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmontenegro.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Katamare Hotel",
+            description:
+              "A four-star hotel near Bečići Beach with sea-view room options.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fkatamare.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
