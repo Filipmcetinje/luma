@@ -1196,18 +1196,31 @@ const places = [
             description:
               "Stay within the historic island village, where restored stone houses, cobbled lanes, and courtyards overlook the Adriatic. Check the official website for seasonal availability.",
             url: "https://www.aman.com/resorts/aman-sveti-stefan",
+            linkLabel: "Check availability on Aman",
           },
           {
             name: "Hotel California",
             description:
               "A beachfront hotel facing Sveti Stefan, with a dedicated beach area for guests. Welcomes adults and children over 12.",
-            url: "https://hotelcalifornia.me/en/",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fcalifornia.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Hotel Azimut",
             description:
-              "A hotel overlooking Sveti Stefan, with an indoor swimming pool, spa, and restaurant.",
-            url: "https://hotel-azimut.com/en/",
+              "A hotel overlooking Sveti Stefan, with a spa and restaurant.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fazimut-85315.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Villa Geba Boutique Hotel",
+            description:
+              "A boutique hotel in Sveti Stefan with sea-view rooms.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-geba.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
