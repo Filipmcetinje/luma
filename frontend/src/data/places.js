@@ -1161,19 +1161,25 @@ const places = [
             name: "Maestral Resort & Casino",
             description:
               "A beachfront resort in Pržno with rooms and suites, restaurants, and a spa.",
-            url: "https://www.maestral.me/en/luxury-resort-montenegro",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmaestral-resort-casino.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Villa Katarina",
             description:
               "Rooms, studios, and apartments around 120 metres from Pržno Beach, with a seasonal outdoor pool and private parking.",
-            url: "https://villakatarina.me/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-katarina-budva12.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Springs Apartments & Rooms",
             description:
               "Family-run apartments and rooms near the entrance to Miločer Park, around 70 metres from Pržno Beach.",
-            url: "https://simo-przno.com/",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fsprings-apartments.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
