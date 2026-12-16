@@ -1309,19 +1309,24 @@ const places = [
             name: "Hotel Poseidon",
             description:
               "A beachfront hotel at the eastern end of Jaz, with rooms, apartments, and a shaded restaurant terrace beside the sea.",
-            url: "https://poseidon-jaz.com/en/home",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fposeidon-jaz.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Galija Jaz Apartments",
             description:
               "Studio apartments directly on Jaz Beach, with kitchenettes, terraces, and parking.",
-            url: "https://www.galijajaz.com/",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fgalija-jaz.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Palma Jaz",
             description:
               "Studios and apartments close to Jaz Beach, with a restaurant and beach bar.",
             url: "https://palmajaz.com/?lang=en",
+            linkLabel: "Visit official website",
           },
         ],
       },
