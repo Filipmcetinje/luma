@@ -1256,6 +1256,14 @@ const places = [
             isAffiliate: true,
           },
           {
+            name: "Hotel AMI Budva Petrovac",
+            description:
+              "A five-star hotel in Petrovac na Moru with two swimming pools and a spa.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmelia-budva-petrovac.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
             name: "Hotel Palas",
             description:
               "A seafront hotel beside Petrovac’s town beach, convenient for walks along the promenade.",
