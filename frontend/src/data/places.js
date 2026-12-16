@@ -1279,6 +1279,22 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Hotel Harmony by Aycon",
+            description:
+              "A hotel in Petrovac with a seasonal outdoor pool, an on-site restaurant, and rooms with furnished terraces.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fharmony-petrovac-na-moru.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Hotel Eleven",
+            description:
+              "A hotel in Petrovac na Moru with an outdoor pool and an on-site restaurant.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Feleven.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
       },
       {
