@@ -1322,11 +1322,27 @@ const places = [
             isAffiliate: true,
           },
           {
-            name: "Palma Jaz",
+            name: "Hotel Odissey Jaz",
+            description: "A hotel on Jadranski put near Jaz Beach.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fodissey.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Hotel Opera Jaz",
             description:
-              "Studios and apartments close to Jaz Beach, with a restaurant and beach bar.",
-            url: "https://palmajaz.com/?lang=en",
-            linkLabel: "Visit official website",
+              "A hotel in the Jaz area near Jaz Beach, just outside Budva.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fopera-jaz.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Hotel Aruba",
+            description:
+              "A hotel in Lastva Grbaljska with an outdoor pool, a short drive from Jaz Beach.",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Faruba.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
