@@ -1251,19 +1251,25 @@ const places = [
             name: "Hotel Riva by Aycon",
             description:
               "A beachfront hotel on Petrovac’s promenade, with a restaurant terrace overlooking the beach.",
-            url: "https://ayconhotels.com/hotel-riva/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Friva-petrovac-na-moru.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Hotel Palas",
             description:
               "A seafront hotel beside Petrovac’s town beach, convenient for walks along the promenade.",
-            url: "https://www.booking.com/hotel/me/palas.html",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpalas.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Vile Oliva Hotel & Resort",
             description:
               "A resort around 80 metres from Petrovac Beach, offering rooms, suites, and swimming pools.",
-            url: "https://www.vileoliva.com/en/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvile-oliva.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
