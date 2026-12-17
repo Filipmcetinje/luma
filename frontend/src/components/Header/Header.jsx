@@ -57,6 +57,10 @@ function Header({ favoriteCount, currentUser, onLogout }) {
           Blog
         </Link>
 
+        <Link className="header__link" to="/conversations">
+          Conversations
+        </Link>
+
         <Link className="header__link" to="/favorites">
           Favorites ({favoriteCount})
         </Link>
