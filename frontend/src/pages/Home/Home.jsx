@@ -320,6 +320,51 @@ function Home() {
               </Link>
             </div>
           </section>
+
+          <section
+            className="home__stories"
+            aria-labelledby="home-conversations-title"
+          >
+            <div className="home__section-header">
+              <div>
+                <h2 className="home__heading" id="home-conversations-title">
+                  Luma Conversations
+                </h2>
+
+                <p className="home__section-description">
+                  I share a thought from my own life and leave room for you to
+                  take it somewhere I hadn’t thought of.
+                </p>
+              </div>
+
+              <Link className="home__text-link" to="/conversations">
+                All conversations ↗
+              </Link>
+            </div>
+
+            <div className="home__stories-grid">
+              <Link
+                className="home__story-card home__story-card_featured"
+                to="/conversations"
+              >
+                <img
+                  className="home__story-image"
+                  src="https://res.cloudinary.com/kneu7ajr/image/upload/f_auto,q_auto,w_1200/abstract.jpg"
+                  alt="Abstract, a painting by Filip Milosevic"
+                  loading="lazy"
+                />
+
+                <div className="home__story-content">
+                  <h3>What I can’t put into words</h3>
+                  <p>
+                    A question about two of my paintings led to a conversation
+                    about music and the things we can express without words.
+                  </p>
+                  <span>Explore conversations →</span>
+                </div>
+              </Link>
+            </div>
+          </section>
         </div>
       </div>
 
