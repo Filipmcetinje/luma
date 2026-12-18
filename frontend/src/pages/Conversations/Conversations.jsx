@@ -29,6 +29,18 @@ function Conversations() {
           </figcaption>
         </figure>
       </div>
+
+      <article className="conversations__article">
+        <h2>A place you keep returning to</h2>
+        <p>What draws you back to a familiar place?</p>
+
+        <Link
+          className="conversations__back"
+          to="/conversations/a-place-you-keep-returning-to"
+        >
+          Read the conversation →
+        </Link>
+      </article>
     </main>
   );
 }
