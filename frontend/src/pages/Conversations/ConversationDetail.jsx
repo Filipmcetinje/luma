@@ -1,7 +1,22 @@
+import { useState } from "react";
+
 import { Link } from "react-router-dom";
 import "./Conversations.css";
 
 function ConversationDetail() {
+  const [preview, setPreview] = useState(null);
+
+  function handleCommentSubmit(event) {
+    event.preventDefault();
+
+    const formData = new FormData(event.currentTarget);
+    const name = formData.get("name").trim();
+    const message = formData.get("message").trim();
+
+    if (!name || !message) return;
+
+    setPreview({ name, message });
+  }
   return (
     <main className="conversations">
       <Link className="conversations__back" to="/conversations">
@@ -31,6 +46,34 @@ function ConversationDetail() {
             you there?
           </strong>
         </p>
+
+        <form
+          className="conversations__comment-form"
+          onSubmit={handleCommentSubmit}
+        >
+          <h2>Share your experience</h2>
+
+          <label htmlFor="comment-name">Display name</label>
+          <input id="comment-name" name="name" maxLength={60} required />
+
+          <label htmlFor="comment-message">Your comment</label>
+          <textarea
+            id="comment-message"
+            name="message"
+            rows={5}
+            maxLength={1500}
+            required
+          />
+
+          <button type="submit">Preview comment</button>
+
+          {preview && (
+            <div role="status">
+              <strong>{preview.name}</strong>
+              <p>{preview.message}</p>
+            </div>
+          )}
+        </form>
       </article>
     </main>
   );

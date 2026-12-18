@@ -84,6 +84,39 @@
   margin-bottom: 20px;
 }
 
+.conversations__comment-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.conversations__comment-form h2 {
+  margin: 0 0 8px;
+}
+
+.conversations__comment-form input,
+.conversations__comment-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #bdc7bb;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.conversations__comment-form button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #253c30;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
 @media (max-width: 700px) {
   .conversations {
     padding: 16px 20px 36px;
