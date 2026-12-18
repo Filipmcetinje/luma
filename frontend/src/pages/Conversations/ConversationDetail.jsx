@@ -1,21 +1,98 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { Link } from "react-router-dom";
 import "./Conversations.css";
 
-function ConversationDetail() {
-  const [preview, setPreview] = useState(null);
+const apiUrl =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? "http://localhost:3001" : "");
 
-  function handleCommentSubmit(event) {
+const commentsUrl = apiUrl
+  ? `${apiUrl.replace(/\/+$/, "")}/conversations/a-place-you-keep-returning-to/comments`
+  : "";
+
+function ConversationDetail() {
+  const [isSending, setIsSending] = useState(false);
+  const [feedback, setFeedback] = useState("");
+
+  const [comments, setComments] = useState([]);
+  const [commentsStatus, setCommentsStatus] = useState("loading");
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function loadComments() {
+      try {
+        if (!commentsUrl) throw new Error("Comment service unavailable.");
+
+        const response = await fetch(commentsUrl, {
+          signal: controller.signal,
+        });
+
+        if (!response.ok) throw new Error("Could not load comments.");
+
+        const data = await response.json();
+        setComments(data);
+        setCommentsStatus("ready");
+      } catch {
+        if (!controller.signal.aborted) {
+          setCommentsStatus("error");
+        }
+      }
+    }
+
+    loadComments();
+
+    return () => controller.abort();
+  }, []);
+
+  async function handleCommentSubmit(event) {
     event.preventDefault();
 
-    const formData = new FormData(event.currentTarget);
-    const name = formData.get("name").trim();
-    const message = formData.get("message").trim();
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    const name = String(formData.get("name") ?? "").trim();
+    const message = String(formData.get("message") ?? "").trim();
 
-    if (!name || !message) return;
+    if (!name || !message) {
+      setFeedback("Enter a display name and a comment.");
+      return;
+    }
 
-    setPreview({ name, message });
+    setIsSending(true);
+    setFeedback("");
+
+    try {
+      if (!apiUrl) {
+        throw new Error("The comment service is unavailable.");
+      }
+
+      const response = await fetch(
+        `${apiUrl.replace(/\/+$/, "")}/conversations/a-place-you-keep-returning-to/comments`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, message }),
+        },
+      );
+
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || "Your comment could not be sent.");
+      }
+
+      form.reset();
+      setFeedback(result.message);
+    } catch (error) {
+      setFeedback(
+        error instanceof TypeError
+          ? "Couldn’t reach the comment service. Please try again."
+          : error.message,
+      );
+    } finally {
+      setIsSending(false);
+    }
   }
   return (
     <main className="conversations">
@@ -47,6 +124,23 @@ function ConversationDetail() {
           </strong>
         </p>
 
+        <section aria-labelledby="reader-comments-title">
+          <h2 id="reader-comments-title">Reader comments</h2>
+
+          {commentsStatus === "loading" && <p>Loading comments…</p>}
+          {commentsStatus === "error" && <p>Couldn’t load comments.</p>}
+          {commentsStatus === "ready" && comments.length === 0 && (
+            <p>No published comments yet.</p>
+          )}
+
+          {comments.map((comment) => (
+            <div key={comment._id}>
+              <strong>{comment.name}</strong>
+              <p>{comment.message}</p>
+            </div>
+          ))}
+        </section>
+
         <form
           className="conversations__comment-form"
           onSubmit={handleCommentSubmit}
@@ -65,14 +159,11 @@ function ConversationDetail() {
             required
           />
 
-          <button type="submit">Preview comment</button>
+          <button type="submit" disabled={isSending}>
+            {isSending ? "Sending…" : "Send comment"}
+          </button>
 
-          {preview && (
-            <div role="status">
-              <strong>{preview.name}</strong>
-              <p>{preview.message}</p>
-            </div>
-          )}
+          {feedback && <p role="status">{feedback}</p>}
         </form>
       </article>
     </main>

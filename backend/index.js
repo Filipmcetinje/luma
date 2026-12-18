@@ -28,6 +28,10 @@ import {
   removeJournalPhoto,
 } from "./controllers/journal.js";
 import { receiveJournalPhoto } from "./middleware/journalPhoto.js";
+import {
+  createConversationComment,
+  getConversationComments,
+} from "./controllers/conversationComments.js";
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -43,6 +47,9 @@ app.use(
 );
 
 app.use(express.json());
+
+app.post("/conversations/:slug/comments", createConversationComment);
+app.get("/conversations/:slug/comments", getConversationComments);
 
 app.post("/signup", signup);
 app.post("/login", login);

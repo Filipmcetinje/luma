@@ -1,0 +1,66 @@
+import ConversationComment from "../models/conversationComment.js";
+
+export async function createConversationComment(req, res, next) {
+  try {
+    if (req.params.slug !== "a-place-you-keep-returning-to") {
+      return res.status(404).json({ message: "Conversation not found." });
+    }
+
+    const { name, message } = req.body ?? {};
+
+    if (typeof name !== "string" || typeof message !== "string") {
+      return res.status(400).json({
+        message: "Enter a display name and a comment.",
+      });
+    }
+
+    const cleanName = name.trim();
+    const cleanMessage = message.trim();
+
+    if (
+      !cleanName ||
+      !cleanMessage ||
+      cleanName.length > 60 ||
+      cleanMessage.length > 1500
+    ) {
+      return res.status(400).json({
+        message:
+          "Use 1–60 characters for your name and 1–1500 for your comment.",
+      });
+    }
+
+    await ConversationComment.create({
+      conversationSlug: req.params.slug,
+      name: cleanName,
+      message: cleanMessage,
+    });
+
+    return res.status(201).json({
+      message: "Thanks. Your comment is waiting for review.",
+    });
+  } catch (error) {
+    return next(error);
+  }
+}
+
+export async function getConversationComments(req, res, next) {
+  try {
+    const { slug } = req.params;
+
+    if (slug !== "a-place-you-keep-returning-to") {
+      return res.status(404).json({ message: "Conversation not found." });
+    }
+
+    const comments = await ConversationComment.find({
+      conversationSlug: slug,
+      approved: true,
+    })
+      .select("name message createdAt")
+      .sort({ createdAt: 1 })
+      .lean();
+
+    return res.json(comments);
+  } catch (error) {
+    return next(error);
+  }
+}
