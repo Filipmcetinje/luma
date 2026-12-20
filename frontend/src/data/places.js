@@ -1415,13 +1415,17 @@ const places = [
             name: "Hotel De’Andros",
             description:
               "A hotel in Virpazar offering rooms and apartments, including options with lake views.",
-            url: "https://hoteldeandros.me/",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fde-andros-virpazar.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Hotel Pelikan",
             description:
               "A family hotel in Virpazar with traditionally styled accommodation and a restaurant serving local dishes.",
-            url: "https://pelikan-zec.com/hotel/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpelikan.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         transportAdvice:
