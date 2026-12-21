@@ -18,6 +18,8 @@ function ConversationDetail() {
   const [comments, setComments] = useState([]);
   const [commentsStatus, setCommentsStatus] = useState("loading");
 
+  const [commentsRefresh, setCommentsRefresh] = useState(0);
+
   useEffect(() => {
     const controller = new AbortController();
 
@@ -44,7 +46,7 @@ function ConversationDetail() {
     loadComments();
 
     return () => controller.abort();
-  }, []);
+  }, [commentsRefresh]);
 
   async function handleCommentSubmit(event) {
     event.preventDefault();
@@ -63,18 +65,15 @@ function ConversationDetail() {
     setFeedback("");
 
     try {
-      if (!apiUrl) {
+      if (!commentsUrl) {
         throw new Error("The comment service is unavailable.");
       }
 
-      const response = await fetch(
-        `${apiUrl.replace(/\/+$/, "")}/conversations/a-place-you-keep-returning-to/comments`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ name, message }),
-        },
-      );
+      const response = await fetch(commentsUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, message }),
+      });
 
       const result = await response.json();
 
@@ -84,6 +83,7 @@ function ConversationDetail() {
 
       form.reset();
       setFeedback(result.message);
+      setCommentsRefresh((current) => current + 1);
     } catch (error) {
       setFeedback(
         error instanceof TypeError
