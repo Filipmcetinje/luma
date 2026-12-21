@@ -40,3 +40,15 @@ export function requireAuth(req, res, next) {
     });
   }
 }
+
+export function requireConversationsAdmin(req, res, next) {
+  const adminUserId = process.env.CONVERSATIONS_ADMIN_USER_ID?.trim();
+
+  if (!adminUserId || req.userId !== adminUserId) {
+    return res.status(403).json({
+      message: "Only the Luma owner can review comments.",
+    });
+  }
+
+  return next();
+}

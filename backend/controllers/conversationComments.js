@@ -33,10 +33,11 @@ export async function createConversationComment(req, res, next) {
       conversationSlug: req.params.slug,
       name: cleanName,
       message: cleanMessage,
+      approved: true,
     });
 
     return res.status(201).json({
-      message: "Thanks. Your comment is waiting for review.",
+      message: "Your comment was published.",
     });
   } catch (error) {
     return next(error);
