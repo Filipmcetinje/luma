@@ -611,7 +611,12 @@ function App() {
         <Route path="/conversations" element={<Conversations />} />
         <Route
           path="/conversations/a-place-you-keep-returning-to"
-          element={<ConversationDetail />}
+          element={
+            <ConversationDetail
+              token={accountToken}
+              canHideComments={auth?.user?.canHideConversationComments === true}
+            />
+          }
         />
         <Route path="/inspiration" element={<Inspiration />} />
         <Route

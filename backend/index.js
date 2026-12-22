@@ -3,7 +3,7 @@ import express from "express";
 import cors from "cors";
 import mongoose from "mongoose";
 import { signup, login } from "./controllers/auth.js";
-import { requireAuth } from "./middleware/auth.js";
+
 import { getCurrentUser } from "./controllers/users.js";
 import {
   getFavorites,
@@ -31,7 +31,9 @@ import { receiveJournalPhoto } from "./middleware/journalPhoto.js";
 import {
   createConversationComment,
   getConversationComments,
+  hideConversationComment,
 } from "./controllers/conversationComments.js";
+import { requireAuth, requireConversationsAdmin } from "./middleware/auth.js";
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -74,6 +76,13 @@ app.post(
   addJournalPhoto,
 );
 app.delete("/journal/:entryId/photo", requireAuth, removeJournalPhoto);
+
+app.patch(
+  "/admin/conversation-comments/:commentId/hide",
+  requireAuth,
+  requireConversationsAdmin,
+  hideConversationComment,
+);
 
 app.get("/health", (req, res) => {
   res.json({ status: "ok", message: "Luma backend is running" });

@@ -13,6 +13,8 @@ export async function getCurrentUser(req, res) {
     return res.json({
       user: {
         id: user._id,
+        canHideConversationComments:
+          req.userId === process.env.CONVERSATIONS_ADMIN_USER_ID?.trim(),
         name: user.name,
         email: user.email,
       },

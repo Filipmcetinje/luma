@@ -11,7 +11,8 @@ const commentsUrl = apiUrl
   ? `${apiUrl.replace(/\/+$/, "")}/conversations/a-place-you-keep-returning-to/comments`
   : "";
 
-function ConversationDetail() {
+function ConversationDetail({ token, canHideComments }) {
+  const [hideFeedback, setHideFeedback] = useState("");
   const [isSending, setIsSending] = useState(false);
   const [feedback, setFeedback] = useState("");
 
@@ -47,6 +48,33 @@ function ConversationDetail() {
 
     return () => controller.abort();
   }, [commentsRefresh]);
+
+  async function handleHideComment(commentId) {
+    setHideFeedback("");
+
+    try {
+      const response = await fetch(
+        `${apiUrl.replace(/\/+$/, "")}/admin/conversation-comments/${commentId}/hide`,
+        {
+          method: "PATCH",
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
+
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(result.message || "Couldn’t hide the comment.");
+      }
+
+      setComments((current) =>
+        current.filter((comment) => comment._id !== commentId),
+      );
+      setCommentsRefresh((current) => current + 1);
+      setHideFeedback("Comment hidden.");
+    } catch (error) {
+      setHideFeedback(error.message || "Couldn’t hide the comment.");
+    }
+  }
 
   async function handleCommentSubmit(event) {
     event.preventDefault();
@@ -137,8 +165,18 @@ function ConversationDetail() {
             <div key={comment._id}>
               <strong>{comment.name}</strong>
               <p>{comment.message}</p>
+              {canHideComments && token && (
+                <button
+                  type="button"
+                  aria-label={`Hide comment by ${comment.name}`}
+                  onClick={() => handleHideComment(comment._id)}
+                >
+                  Hide
+                </button>
+              )}
             </div>
           ))}
+          {hideFeedback && <p role="status">{hideFeedback}</p>}
         </section>
 
         <form

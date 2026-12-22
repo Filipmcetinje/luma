@@ -65,3 +65,26 @@ export async function getConversationComments(req, res, next) {
     return next(error);
   }
 }
+
+export async function hideConversationComment(req, res, next) {
+  const { commentId } = req.params;
+
+  if (!/^[a-f0-9]{24}$/i.test(commentId)) {
+    return res.status(400).json({ message: "Invalid comment ID." });
+  }
+
+  try {
+    const result = await ConversationComment.updateOne(
+      { _id: commentId },
+      { $set: { approved: false } },
+    );
+
+    if (result.matchedCount === 0) {
+      return res.status(404).json({ message: "Comment not found." });
+    }
+
+    return res.json({ message: "Comment hidden." });
+  } catch (error) {
+    return next(error);
+  }
+}
