@@ -1471,19 +1471,25 @@ const places = [
             name: "Apartments Pristan",
             description:
               "Apartments in Dodoši with kitchen facilities, a terrace, and parking.",
-            url: "https://booking-montenegro.me/en/accommodation/apartmani-pristan/",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartmani-most-dodosi.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Stone House Kana–Skadar Lake",
             description:
               "A one-bedroom holiday home in Dodoši with a kitchen, terrace, and private parking.",
-            url: "https://www.booking.com/hotel/me/stone-house-kana-skadar-lake.html",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fstone-house-kana-skadar-lake.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Lake View Apartment Dodosi",
             description:
               "A two-bedroom apartment in Dodoši with a kitchen, terrace, lake views, and private parking.",
-            url: "https://www.booking.com/hotel/me/vila-studenac.en-gb.html",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvila-studenac.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         transportAdvice:
