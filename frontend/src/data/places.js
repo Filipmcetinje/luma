@@ -1443,13 +1443,17 @@ const places = [
             name: "Karuc Apartments",
             description:
               "Apartments in Karuč with kitchen facilities and terrace or balcony options.",
-            url: "https://www.booking.com/hotel/me/karuc-apartment.html",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fkaruc-apartment.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Feel the Karuch",
             description:
               "A one-bedroom holiday home in Karuč with a living room, kitchenette, and terrace.",
-            url: "https://www.booking.com/hotel/me/feel-the-karuch.html",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Ffeel-the-karuch.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
         transportAdvice:
