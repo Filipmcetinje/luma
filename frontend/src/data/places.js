@@ -1427,6 +1427,14 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Skadar Lake Apartments Pajovic",
+            description:
+              "Apartments in Donja Seoca near Lake Skadar, with free private parking.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpajovic.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
         transportAdvice:
           "If you have booked a boat or kayaking outing, confirm the exact meeting point in Virpazar before travelling. Ask about parking if driving, or arrange your return pickup if arriving by taxi. Before booking, check the route, duration, weather arrangements, and whether the national park entrance fee is included.",
@@ -1517,6 +1525,15 @@ const places = [
             description:
               "A lakeside property listed with wooden bungalows and camping. Contact the host to confirm opening dates, availability, and facilities.",
             url: "https://www.moja-djelatnost.me/najbolje-izletiste-bar-crna-gora/konoba-murici/MM19MIB0",
+            linkLabel: "View contact details",
+          },
+          {
+            name: "Eco-Apartment Ostros Skutarisee",
+            description:
+              "An apartment in Ćurjan near Ostros, on the Skadar Lake side of Montenegro.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Feco-apartment-ostros.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
