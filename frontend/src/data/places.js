@@ -1435,6 +1435,14 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Guesthouse Feel Lake",
+            description:
+              "A guesthouse in Godinje, near Virpazar and Lake Skadar.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Ffeel-lake.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
         transportAdvice:
           "If you have booked a boat or kayaking outing, confirm the exact meeting point in Virpazar before travelling. Ask about parking if driving, or arrange your return pickup if arriving by taxi. Before booking, check the route, duration, weather arrangements, and whether the national park entrance fee is included.",
