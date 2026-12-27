@@ -1564,19 +1564,25 @@ const places = [
         name: "Hotel Perla",
         description:
           "A seaside hotel in Savina, beside the Pet Danica promenade, with beach access and views towards the entrance to the bay.",
-        url: "https://perla.me/hotel-perla4",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fperla.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Lazure Hotel & Marina",
         description:
           "A waterfront hotel in Meljine, combining a restored historic building with contemporary accommodation, a marina, and a spa.",
-        url: "https://www.lazure.me/",
+        url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Flazure-marina.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
       {
         name: "Boutique Hotel Kredo",
         description:
           "A small hotel beside the marina in Meljine, with rooms, suites, and apartments near the seafront promenade.",
-        url: "https://perla.me/hotel-kredo",
+        url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fboutique-kredo.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
       },
     ],
     transportAdvice:
