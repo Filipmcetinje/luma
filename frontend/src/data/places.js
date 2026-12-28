@@ -1650,6 +1650,22 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Hotel Talia",
+            description:
+              "A hotel in Igalo, a two-minute walk from Talia Beach, with an indoor pool and a spa.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Ftalia.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Iberostar Waves Herceg Novi All Inclusive",
+            description:
+              "An all-inclusive waterfront resort in Njivice, near Igalo.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fiberostar-herceg-novi.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
       },
       {
