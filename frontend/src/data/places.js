@@ -1592,6 +1592,14 @@ const places = [
         linkLabel: "View on Booking.com",
         isAffiliate: true,
       },
+      {
+        name: "Stanica B&B",
+        description:
+          "A waterfront B&B on Herceg Novi’s seaside promenade, with sea-view rooms and a terrace.",
+        url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Faurora-herceg-novi.en-gb.html",
+        linkLabel: "View on Booking.com",
+        isAffiliate: true,
+      },
     ],
     transportAdvice:
       "For local bus journeys around Herceg Novi, check Blue Line’s published timetables. Confirm the timetable’s date, your nearest stop, direction, and return service before travelling. If arriving by intercity bus, check your onward route from the bus station to your accommodation. The Old Town has many steps, so ask about the nearest suitable drop-off point when bringing luggage. For taxis or airport transfers, agree on the full fare before departure. If driving, confirm parking arrangements with your accommodation before arrival.",
