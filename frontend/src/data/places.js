@@ -1631,19 +1631,24 @@ const places = [
             name: "Institut Dr Simo Milošević",
             description:
               "Igalo’s established rehabilitation institute, offering accommodation alongside physical medicine and rehabilitation programmes. Contact the institute to confirm available accommodation, treatment packages, and booking requirements.",
-            url: "https://igalospa.com/",
+            url: "https://igalospa.com/en/reservation/",
+            linkLabel: "Request a reservation",
           },
           {
             name: "Palmon Bay Hotel & Spa",
             description:
               "A waterfront hotel in Igalo, with a spa and access to the seafront for walks beside the bay.",
-            url: "https://palmonbayspa.com/",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fpalmon-bay-spa.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Hotel Lighthouse",
             description:
               "A hotel in central Igalo, near the sea and within reach of the area's cafés, restaurants, and promenade.",
-            url: "https://www.hotellighthouse.me/index.php/en/home-2",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Flighthouse-igalo.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
