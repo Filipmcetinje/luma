@@ -1693,11 +1693,12 @@ const places = [
             isAffiliate: true,
           },
           {
-            name: "Little Rose Bay",
+            name: "Rose – Apartmani Janovic",
             description:
-              "Self-catering apartments beside Male Rose bay, with sea views, kitchens, and terraces. Ask about the walking route from parking and help with luggage.",
-            url: "https://www.montenegro-traveler.com/en/Apartments/Rose/Little-Rose-Bay",
-            linkLabel: "View listing",
+              "Beachfront apartments in Rose with sea views, a sun terrace, and a private beach area.",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Frose-apartmani-janovic.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
