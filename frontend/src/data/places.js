@@ -1680,19 +1680,24 @@ const places = [
             name: "Forte Rose",
             description:
               "Seaside accommodation in Rose, with stone villas and suites, terraces, and access to the waterfront.",
-            url: "https://forterose.me/accomodation/",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fforte-rose.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartments Barižon",
             description:
               "Apartments in Rose with kitchens, outdoor space, and access to the sea, near the small bay of Male Rose.",
-            url: "https://www.booking.com/hotel/me/apartments-barizon.html",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartments-barizon.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Little Rose Bay",
             description:
               "Self-catering apartments beside Male Rose bay, with sea views, kitchens, and terraces. Ask about the walking route from parking and help with luggage.",
             url: "https://www.montenegro-traveler.com/en/Apartments/Rose/Little-Rose-Bay",
+            linkLabel: "View listing",
           },
         ],
       },
