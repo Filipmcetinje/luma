@@ -1719,12 +1719,30 @@ const places = [
             isAffiliate: true,
           },
           {
-            name: "Apartments Bojović",
+            name: "Apartments Odiva",
             description:
-              "Studios and apartments in the Žanjice–Mirište area, with kitchens and outdoor terraces.",
-            url: "https://www.apartments-zanjice.com/apartments/",
-            linkLabel: "Visit official website",
+              "Sea-view apartments a three-minute walk from Žanjice Beach, with a swimming pool and free private parking.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvila-odiva.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
+          {
+            name: "Villa Mirista",
+            description:
+              "A seaside stay in Mirište near Žanjice Beach on the Luštica peninsula.",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fvilla-mirista.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Klinci Village Resort",
+            description:
+              "Apartments with an outdoor pool in Klinci on the Luštica peninsula, about 8 km (5 mi) from Žanjice and Mirište beaches.",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fklinci-village-resort-lustica-bay-montenegro.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+
           {
             name: "Villa Nautica",
             description:
