@@ -1714,19 +1714,24 @@ const places = [
             name: "Hotel Art Media",
             description:
               "A small seaside hotel in Žanjice, surrounded by pine and olive trees, with accommodation close to the water.",
-            url: "https://hotelartmedia.com/en/home/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartmani-art-media.en-gb.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Apartments Bojović",
             description:
               "Studios and apartments in the Žanjice–Mirište area, with kitchens and outdoor terraces.",
             url: "https://www.apartments-zanjice.com/apartments/",
+            linkLabel: "Visit official website",
           },
           {
             name: "Villa Nautica",
             description:
               "Apartments near Mirište and Žanjice beaches, with kitchens, separate entrances, and terraces.",
-            url: "https://www.booking.com/hotel/me/apartmani-miriste-zanjice.html",
+            url: "https://www.dpbolvw.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fapartmani-miriste-zanjice.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
