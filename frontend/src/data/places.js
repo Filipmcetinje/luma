@@ -1765,25 +1765,33 @@ const places = [
             name: "One&Only Portonovi",
             description:
               "A luxury beachfront resort in Portonovi, Kumbor, with rooms, suites, and villas near the marina.",
-            url: "https://www.oneandonlyresorts.com/portonovi",
+            url: "https://www.tkqlhce.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fone-amp-only-portonovi.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Carine Hotel Kumbor",
             description:
               "A beachfront hotel in Kumbor, with indoor and outdoor pools, spa facilities, and views across the Bay of Kotor.",
-            url: "https://carinehotels.me/en/carine-hotel-kumbor-superior-4/",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fcarine-kumbor.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Hotel Fiammanti",
             description:
               "A hotel in Đenovići, offering a base for exploring the village and the surrounding Herceg Novi riviera.",
-            url: "https://www.hotelfiammanti.me/index.php/en/",
+            url: "https://www.anrdoezrs.net/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Ffiammanti.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
           {
             name: "Monte Aria Panorama Suites",
             description:
               "Apartment accommodation in Baošići, offering an alternative to a hotel stay along this part of the bay.",
-            url: "https://montearia.com/en/contact/",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fmonte-aria.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
           },
         ],
       },
