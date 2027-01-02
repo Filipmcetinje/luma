@@ -1793,6 +1793,21 @@ const places = [
             linkLabel: "View on Booking.com",
             isAffiliate: true,
           },
+          {
+            name: "Portonovi – Marina Residences Sea View Apartment",
+            description:
+              "A two-bedroom apartment at the Portonovi marina in Kumbor, with a fully equipped kitchen, a terrace, and access to an outdoor pool.",
+            url: "https://www.jdoqocy.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fportonovi-marina-residences-sea-view-apartment.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
+          {
+            name: "Hotel Xanadu",
+            description: "A hotel in Kumbor with an outdoor pool.",
+            url: "https://www.kqzyfj.com/click-101911682-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fme%2Fxanadu.html",
+            linkLabel: "View on Booking.com",
+            isAffiliate: true,
+          },
         ],
       },
     ],
